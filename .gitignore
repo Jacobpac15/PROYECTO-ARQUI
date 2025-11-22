@@ -1,0 +1,28 @@
+﻿# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+
+# Cobertura y reportes grandes
+htmlcov/
+.coverage
+coverage.xml
+reports/
+
+# Node / web
+node_modules/
+dist/
+build/
+
+# Docker y logs
+*.log
+.env
+
+# JMeter resultados pesados
+jmeter/results/
+
+# IDE
+.vscode/
+.idea/
